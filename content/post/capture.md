@@ -7,6 +7,7 @@ layout: "single"
         在同一局域网下，qq通过我的手机发送给电脑的内容是不加密的，因此可以将传输内容还原。
 实际操作：
         手机和电脑处于同一局域网，用电脑向手机发送文件，再通过wireshark抓包
+
 ![可可爱爱的alice](/images/capture.png)
 看到最开始的tcp层，使用跟踪tcp流。
 ![可可爱爱的alice](/images/stream.png)

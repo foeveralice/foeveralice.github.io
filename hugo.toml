@@ -26,15 +26,5 @@ theme = "hugo-theme-stack"
     [menu.main.params]
         icon = "brand-github"
 
-[params]        
-[Params.sidebar]
-    conpact = "false"
-    avatar = "/img/alice.jpg"
 
-[Params.article]
-    readtime = "true"
-
-[services.disqus]
-    shortname = "hugo-theme-stack"
-    enable = "true"
         
