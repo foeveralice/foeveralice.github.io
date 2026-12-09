@@ -2,6 +2,13 @@
 title: "通过wireshark对qq进行流量抓包，并进行文件恢复。"
 date: "2026-10-25"
 layout: "single"
+description: "使用 Wireshark 抓取 QQ 流量并恢复传输文件"
+tags:
+    - 网络
+    - Wireshark
+    - 抓包
+categories:
+    - 学习笔记
 ---
 实现前提：
         在同一局域网下，qq通过我的手机发送给电脑的内容是不加密的，因此可以将传输内容还原。

@@ -2,6 +2,12 @@
 title: "等保2.0的理解"
 date: 2026-10-11
 layout: single
+description: "等保 2.0 的理念学习笔记"
+tags:
+    - 等保
+    - 安全
+categories:
+    - 学习笔记
 ---
 ![可可爱爱的alice](/images/alice.webp)
 ---
